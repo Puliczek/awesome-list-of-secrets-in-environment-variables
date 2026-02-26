@@ -333,6 +333,7 @@ Thanks! 🦄
 - [An Introduction to Environment Variables and How to Use Them](https://medium.com/chingu/an-introduction-to-environment-variables-and-how-to-use-them-f602f66d15fa)
 - [Why you shouldn't use ENV variables for secret data](https://diogomonica.com/2017/03/27/why-you-shouldnt-use-env-variables-for-secret-data/)
 - [The Triumph and Tragedy of .env Files](https://blog.doppler.com/the-triumph-and-tragedy-of-env-files)
+- [KeyEnv - CLI-first secrets manager replacing .env files](https://keyenv.com)
 
 # 🤝 Show your support
 
